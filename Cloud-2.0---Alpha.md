@@ -2,11 +2,11 @@ The Cloud 2.0 Alpha marks the initial preview of the upcoming Cloud 2. The Alpha
 
 Changes to the alpha will be pushed when ready, and we will try to push new changes frequently.
 
-## Phases
+## Releases
 
-### Phase 1
+### 2.0-alpha.1
 
-The first phase will a quick look into what we are planning. It will only be possible to access the system through our public API.
+The first alpha will a quick look into what we are planning. It will only be possible to access the system through our public API.
 
 Replica management will be close to feature complete, with features like:
 - Code deploy
