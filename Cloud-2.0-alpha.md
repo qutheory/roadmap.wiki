@@ -26,10 +26,10 @@ The following features will be available:
   - [x] Resize
   - [x] Configuration management
 - [x] Database
- - [x] MariaDB
-  - [x] Create server
+  - [x] MariaDB
+    - [x] Create server
 - [x] Cache
- - [x] Redis
-  - [x] Create server
+  - [x] Redis
+    - [x] Create server
 
 **NB:** For code deploy, we will at first only support deploying through our Git server. Information about how this works will be added later
