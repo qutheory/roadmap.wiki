@@ -1,3 +1,1 @@
-# Vapor Cloud 2.0 Alpha
-
 Information about the Cloud 2.0 Alpha...
