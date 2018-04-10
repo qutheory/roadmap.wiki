@@ -40,7 +40,10 @@ Alpha.2 is not fully planned yet, but features will include
 
 - [x] Organization support for our Git server
 - [x] Database
+  - [x] IP Whitelist
   - [x] PostgreSQL
     - [x] Create server
   - [x] MySQL
     - [x] Create server
+- [x] Redis
+  - [x] IP Whitelist
