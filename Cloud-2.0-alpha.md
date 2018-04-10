@@ -1,6 +1,8 @@
 The Cloud 2.0 Alpha marks the initial preview of the upcoming Cloud 2. The Alpha will be highly unstable, and should only be used for testing the system.
 
-Changes to the alpha will be pushed when ready, and we will try to push new changes frequently.
+New alpha releases will be pushed frequently to get new features out quickly.
+
+In theory the alpha will be open, but will be limited in resources, and we would like a notice before hand, so we are sure everyone who help us test it are aligned, please poke `jonas` on Slack before starting using the alpha release.
 
 ## Cloud GIT info
 
