@@ -21,10 +21,10 @@ The first alpha will a quick look into what we are planning. It will only be pos
 The following features will be available:
 
 - [x] Replica
- - [x] Code deploy
- - [x] Scale
- - [x] Resize
- - [x] Configuration management
+  - [x] Code deploy
+  - [x] Scale
+  - [x] Resize
+  - [x] Configuration management
 - [x] Database
  - [x] MariaDB
   - [x] Create server
