@@ -4,6 +4,8 @@ New alpha releases will be pushed frequently to get new features out quickly.
 
 In theory the alpha will be open, but will be limited in resources, and we would like a notice before hand, so we are sure everyone who help us test it are aligned, please poke `jonas` on Slack before starting using the alpha release.
 
+Important information, during the alpha, all databases (including free) will get it's own server. This will change when we hit beta, by then free and hobby will be on shared servers.
+
 ## Cloud GIT info
 
 A significant change of Cloud 2 is our own hosted git server. It will be completely free to use.
@@ -16,12 +18,18 @@ Until the toolbox is ready, there are a couple of manual steps to get up and run
 
 The first alpha will a quick look into what we are planning. It will only be possible to access the system through our public API.
 
-Replica management will be close to feature complete, with features like:
-- Code deploy
-- Scaling
-- Resize
-- Configuration management
+The following features will be available:
 
-Database and redis will in the beginning only support create, and only be with MariaDB support.
+- [x] Replica
+ - [x] Code deploy
+ - [x] Scale
+ - [x] Resize
+ - [x] Configuration management
+- [x] Database
+ - [x] MariaDB
+  - [x] Create server
+- [x] Cache
+ - [x] Redis
+  - [x] Create server
 
-For code deploy, we will at first only support deploying through our Git server. Information about how this works will be added later
+**NB:** For code deploy, we will at first only support deploying through our Git server. Information about how this works will be added later
