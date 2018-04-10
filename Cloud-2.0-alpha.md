@@ -6,7 +6,9 @@ In theory the alpha will be open, but will be limited in resources, and we would
 
 ## Cloud GIT info
 
-Coming soon...
+A significant change of Cloud 2 is our own hosted git server. It will be completely free to use.
+
+Until the toolbox is ready, there are a couple of manual steps to get up and running with this, these will be outlined here.
 
 ## Releases
 
