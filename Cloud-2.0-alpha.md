@@ -12,7 +12,7 @@ Until the toolbox is ready, there are a couple of manual steps to get up and run
 
 ## Releases
 
-### 2.0-alpha.1
+### 2.0-alpha.1 *(Coming soon)*
 
 The first alpha will a quick look into what we are planning. It will only be possible to access the system through our public API.
 
