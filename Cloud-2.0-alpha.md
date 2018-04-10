@@ -33,3 +33,14 @@ The following features will be available:
     - [x] Create server
 
 **NB:** For code deploy, we will at first only support deploying through our Git server. Information about how this works will be added later
+
+### 2.0-alpha.2 *(Coming soon)*
+
+Alpha.2 is not fully planned yet, but features will include
+
+- [x] Organization support for our Git server
+- [x] Database
+  - [x] PostgreSQL
+    - [x] Create server
+  - [x] MySQL
+    - [x] Create server
