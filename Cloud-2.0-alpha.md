@@ -34,7 +34,7 @@ The following features will be available:
 
 **NB:** For code deploy, we will at first only support deploying through our Git server. Information about how this works will be added later
 
-### 2.0-alpha.2 *(Coming soon)*
+### 2.0-alpha.2 *(Planned)*
 
 Alpha.2 is not fully planned yet, but features will include
 
