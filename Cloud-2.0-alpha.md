@@ -4,7 +4,7 @@ New alpha releases will be pushed frequently to get new features out quickly.
 
 In theory the alpha will be open, but will be limited in resources, and we would like a notice before hand, so we are sure everyone who help us test it are aligned, please poke `jonas` on Slack before starting using the alpha release.
 
-Important information, during the alpha, all databases (including free) will get it's own server. This will change when we hit beta, by then free and hobby will be on shared servers.
+**Important information:** during the alpha, all databases (including free) will get it's own server. This will change when we hit beta, by then free and hobby will be on shared servers.
 
 ## Cloud GIT info
 
