@@ -25,6 +25,7 @@ The following features will be available:
   - [x] Scale
   - [x] Resize
   - [x] Configuration management
+  - [x] Hooks intercepted into the container
 - [x] Database
   - [x] MariaDB
     - [x] Create server
@@ -38,6 +39,8 @@ The following features will be available:
 
 Alpha.2 is not fully planned yet, but features will include
 
+- [x] Replica
+  - [x] Support for custom Dockerfile
 - [x] Organization support for our Git server
 - [x] Database
   - [x] IP Whitelist
