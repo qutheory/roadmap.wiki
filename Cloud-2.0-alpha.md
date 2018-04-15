@@ -38,7 +38,7 @@ The password is a random generated UUID, you can find this by hitting the endpoi
 
 ## Releases
 
-### 2.0-alpha.1 *(April 15, 2018)*
+### 2.0-alpha.1 *(April 16, 2018)*
 
 The first alpha will a quick look into what we are planning. It will only be possible to access the system through our public API.
 
