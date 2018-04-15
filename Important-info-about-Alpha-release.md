@@ -1,5 +1,3 @@
-# Alpha warning
-
 Production applications should NEVER run on Alpha releases. There will always be risks when using Alpha. Below is outlined some precautions to take. We will always do our best, to keep it as stable as possible.
 
 ## Security
