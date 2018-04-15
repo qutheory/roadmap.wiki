@@ -12,6 +12,30 @@ A significant change of Cloud 2 is our own hosted git server. It will be complet
 
 Until the toolbox is ready, there are a couple of manual steps to get up and running with this, these will be outlined here.
 
+Until the toolbox is ready, setting up Git is a manual process.
+
+### Setting up remote
+
+(Make sure you have created an application on Vapor Cloud 2 first.)
+
+To setup the git as a remote, go to your application folder, and run
+
+```
+git remote add cloud http://git.vaporcloud.io/<repo-name>
+```
+
+After this all git commands will be run on origin `cloud` e.g.:
+
+```
+git push cloud master
+```
+
+### Auth
+
+For now our git only supports basic auth (username/password). This means it will ask you to login. Username is the email you have created your Vapor Cloud account with.
+
+The password is a random generated UUID, you can find this by hitting the endpoint `/v2/users/me` this will return the git password in plaintext.
+
 ## Releases
 
 ### 2.0-alpha.1 *(April 15, 2018)*
