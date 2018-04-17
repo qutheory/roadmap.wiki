@@ -38,7 +38,7 @@ The password is a random generated UUID, you can find this by hitting the endpoi
 
 ## Releases
 
-### 2.0-alpha.1 *(April 16, 2018)*
+### 2.0-alpha.1 *(April 17, 2018)*
 
 The first alpha will a quick look into what we are planning. It will only be possible to access the system through our public API.
 
@@ -52,6 +52,8 @@ The following features will be available:
   - [x] Hooks intercepted into the container
 - [x] Database
   - [x] MariaDB
+    - [x] Create server
+  - [x] MySQL
     - [x] Create server
 - [x] Cache
   - [x] Redis
@@ -71,8 +73,6 @@ Alpha.2 is not fully planned yet, but features will include
 - [x] Database
   - [x] IP Whitelist
   - [x] PostgreSQL
-    - [x] Create server
-  - [x] MySQL
     - [x] Create server
 - [x] Redis
   - [x] IP Whitelist
