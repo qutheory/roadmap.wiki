@@ -65,7 +65,9 @@ Alpha.2 is not fully planned yet, but features will include
 
 - [x] Replica
   - [x] Support for custom Dockerfile
-- [x] Organization support for our Git server
+- [x] Vapor Cloud Git
+  - [x] Organization support
+  - [x] SSH Support
 - [x] Database
   - [x] IP Whitelist
   - [x] PostgreSQL
