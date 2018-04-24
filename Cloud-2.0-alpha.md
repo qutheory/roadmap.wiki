@@ -55,6 +55,8 @@ The following features will be available:
     - [x] Create server
   - [x] MySQL
     - [x] Create server
+  - [x] PostgreSQL
+    - [x] Create server
 - [x] Cache
   - [x] Redis
     - [x] Create server
